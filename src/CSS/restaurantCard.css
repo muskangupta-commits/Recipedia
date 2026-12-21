@@ -1,0 +1,34 @@
+.resCard {
+  margin: 8px;
+  width: 270px;
+  height: 360px;
+  background-color: #31d3e2;
+  border-radius: 12px;
+  padding: 12px;
+  border: 1px solid #27cfe5;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.resCard:hover {
+  transform: scale(0.97);
+  border-color: #36ccdf;
+  box-shadow: 0 4px 8px rgba(5, 205, 235, 0.2);
+  cursor: pointer;
+}
+
+.resCard > h2,
+.resCard > h4 {
+  margin: 6px 0;
+  color: #0fb3e4;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.resCard > img {
+  width: 100%;
+  height: 50%;
+  object-fit: cover;
+  border-radius: 12px;
+}

@@ -1,0 +1,18 @@
+@keyframes category-marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.category-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: category-marquee 32s linear infinite;
+}
+
+.category-marquee-track:hover {
+  animation-play-state: paused;
+}
